@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/main.css" />
+    <title>Essogram</title>
+  </head>
+  <body>
+    <nav>
+      <% if (locals.username && locals.password) { %>
+      <ul>
+        <li>
+          <a class="text-in-blue my-account" href="/account"
+            ><div class="account-image"></div>
+            <%= username %></a
+          >
+        </li>
+        <li><a class="text-in-blue" href="/feed">Feed</a></li>
+        <li><a class="text-in-blue" href="/help">Help</a></li>
+      </ul>
+      <% } else { %>
+      <ul>
+        <li><a class="text-in-blue" href="/about">About Essogram</a></li>
+        <li><a class="text-in-blue" href="/login">Login</a></li>
+        <li><a class="text-in-blue" href="/help">Help</a></li>
+      </ul>
+      <% } %>
+    </nav>
+    <main></main>
+  </body>
+</html>

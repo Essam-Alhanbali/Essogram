@@ -1,0 +1,12 @@
+<%- include("partials/header.ejs") %>
+
+<% if (!locals.posts || locals.posts.length == 0) { %>
+        <h1 style="margin-top: 15%;">There Are No Posts Yet 🙄</h1>
+        <h3 style="font-weight: 100; margin-top: 10px;">You clan publish your first post <br>from your account tab</h3>
+<% } else { %>
+        <div class="container">
+			<% for (let i = 0; i < posts.length; i++) { %>
+					<div class="post"><%= posts[i].content %></div>
+			<% } %>
+        </div>
+<% } %>
